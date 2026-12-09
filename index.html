@@ -342,16 +342,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <div class="lg:col-span-8">
               <div class="relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-primary shadow-sm">
-                <video
-                  class="w-full aspect-video object-cover"
-                  controls
-                  playsinline
-                  preload="metadata"
-                  aria-label="Introduction to Arogya Ayurveda Wellness Centre by Dr. G. K. Seema"
-                >
-                  <source src="./images/founder_message.mp4" type="video/mp4">
-                  Your browser does not support the video element.
-                </video>
+                <div class="max-w-3xl mx-auto overflow-hidden rounded-xl">
+                  <video
+                    class="w-full h-auto block scale-[1.08]"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    aria-label="Introduction to Arogya Ayurveda Wellness Centre by Dr. G. K. Seema"
+                  >
+                    <source src="./images/founder_message.mp4" type="video/mp4">
+                    Your browser does not support the video element.
+                  </video>
+                </div>
               </div>
               <p class="mt-gutter-sm text-label-sm font-label text-light-on-surface-variant">
                 Video introduction • Dr. G. K. Seema, BAMS, PGDYT
