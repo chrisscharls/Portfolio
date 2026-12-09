@@ -221,7 +221,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="lg:col-span-5">
             <figure class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
-              <img src=".\images\1.jpeg">
+              <img src="./images/1.jpeg"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async">
             </figure>
           </div>
         </div>
@@ -232,7 +235,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           <div class="lg:col-span-5 order-2 lg:order-1">
             <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
-              <img src=".\images\2.jpeg">
+              <img src=".\images\2.jpeg"
+                loading="lazy"
+                decoding="async">
             </div>
           </div>
 
@@ -275,7 +280,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
             <div class="lg:col-span-5">
               <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
-                <img src=".\images\founder.jpeg" alt="Dr. G. K. Seema, Founder of Arogya Ayurveda Wellness Centre" class="w-full h-[460px] md:h-[520px] object-cover object-top">
+                <img src=".\images\founder.jpeg" alt="Dr. G. K. Seema, Founder of Arogya Ayurveda Wellness Centre" class="w-full h-[460px] md:h-[520px] object-cover object-top"
+                  loading="lazy"
+                  decoding="async">
               </div>
             </div>
 
@@ -489,7 +496,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="lg:col-span-6">
             <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
-              <img src=".\images\3.jpeg" alt="Serene colonnaded corridor leading to treatment suites" class="w-full h-[380px] md:h-[440px] object-cover">
+              <img src=".\images\3.jpeg" alt="Serene colonnaded corridor leading to treatment suites" class="w-full h-[380px] md:h-[440px] object-cover" loading="lazy" decoding="async">
             </div>
           </div>
         </div>
@@ -523,43 +530,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
             <figure class="group rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant">
-              <button type="button" class="gallery-trigger w-full text-left block" data-src="../../uploads/img_2208-jpg-31ef1b.jpg" data-caption="Traditional Panchakarma Therapy Room &amp; Wooden Droni">
-                <img src=".\images\4.jpeg" alt="Traditional Panchakarma Therapy Room &amp; Wooden Droni" class="w-full h-60 object-cover">
+              <button type="button" class="gallery-trigger w-full text-left block" data-src=".\images\4.jpeg" data-caption="Traditional Panchakarma Therapy Room &amp; Wooden Droni">
+                <img src=".\images\4.jpeg" alt="Traditional Panchakarma Therapy Room &amp; Wooden Droni" class="w-full h-60 object-cover" loading="lazy" decoding="async">
                 <figcaption class="p-gutter-md font-body text-body-md text-light-on-surface">Panchakarma Therapy Room &amp; Droni</figcaption>
               </button>
             </figure>
 
             <figure class="group rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant">
-              <button type="button" class="gallery-trigger w-full text-left block" data-src="../../uploads/img_2209-jpg-3d5ad9.jpg" data-caption="Shirodhara Therapy Suite">
-                <img src=".\images\5.jpg" alt="Shirodhara Therapy Suite" class="w-full h-60 object-cover">
+              <button type="button" class="gallery-trigger w-full text-left block" data-src=".\images\5.jpg" data-caption="Shirodhara Therapy Suite">
+                <img src=".\images\5.jpg" alt="Shirodhara Therapy Suite" class="w-full h-60 object-cover" loading="lazy" decoding="async">
                 <figcaption class="p-gutter-md font-body text-body-md text-light-on-surface">Shirodhara Therapy Suite</figcaption>
               </button>
             </figure>
 
             <figure class="group rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant">
-              <button type="button" class="gallery-trigger w-full text-left block" data-src="../../uploads/img_2204-jpg-facce6.jpg" data-caption="Reception &amp; Herbal Dispensary">
-                <img src=".\images\6.jpeg" alt="Reception &amp; Herbal Dispensary" class="w-full h-60 object-cover">
+              <button type="button" class="gallery-trigger w-full text-left block" data-src=".\images\6.jpeg" data-caption="Reception &amp; Herbal Dispensary">
+                <img src=".\images\6.jpeg" alt="Reception &amp; Herbal Dispensary" class="w-full h-60 object-cover" loading="lazy" decoding="async">
                 <figcaption class="p-gutter-md font-body text-body-md text-light-on-surface">Reception &amp; Herbal Dispensary</figcaption>
               </button>
             </figure>
 
             <figure class="group rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant">
-              <button type="button" class="gallery-trigger w-full text-left block" data-src="../../uploads/img_2205-jpg-7601f0.jpg" data-caption="Waiting Lounge &amp; Wheelchair Accessibility">
-                <img src=".\images\7.jpeg" alt="Waiting Lounge &amp; Wheelchair Accessibility" class="w-full h-60 object-cover">
+              <button type="button" class="gallery-trigger w-full text-left block" data-src=".\images\7.jpeg" data-caption="Waiting Lounge &amp; Wheelchair Accessibility">
+                <img src=".\images\7.jpeg" alt="Waiting Lounge &amp; Wheelchair Accessibility" class="w-full h-60 object-cover" loading="lazy" decoding="async">
                 <figcaption class="p-gutter-md font-body text-body-md text-light-on-surface">Waiting Lounge &amp; Wheelchair Access</figcaption>
               </button>
             </figure>
 
             <figure class="group rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant">
-              <button type="button" class="gallery-trigger w-full text-left block" data-src="../../uploads/img_2207-jpg-ef661a.jpg" data-caption="Calm Inpatient Recovery Room">
-                <img src=".\images\8.jpeg" alt="Calm Inpatient Recovery Room" class="w-full h-60 object-cover">
+              <button type="button" class="gallery-trigger w-full text-left block" data-src=".\images\8.jpeg" data-caption="Calm Inpatient Recovery Room">
+                <img src=".\images\8.jpeg" alt="Calm Inpatient Recovery Room" class="w-full h-60 object-cover" loading="lazy" decoding="async">
                 <figcaption class="p-gutter-md font-body text-body-md text-light-on-surface">Calm Inpatient Recovery Room</figcaption>
               </button>
             </figure>
 
             <figure class="group rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant">
-              <button type="button" class="gallery-trigger w-full text-left block" data-src="../../uploads/img_2183-jpg-313e79.jpg" data-caption="Traditional Kerala Tiled-Roof Wing">
-                <img src=".\images\9.jpeg" alt="Traditional Kerala Tiled-Roof Wing" class="w-full h-60 object-cover">
+              <button type="button" class="gallery-trigger w-full text-left block" data-src=".\images\9.jpeg" data-caption="Traditional Kerala Tiled-Roof Wing">
+                <img src=".\images\9.jpeg" alt="Traditional Kerala Tiled-Roof Wing" class="w-full h-60 object-cover" loading="lazy" decoding="async">
                 <figcaption class="p-gutter-md font-body text-body-md text-light-on-surface">Traditional Kerala Tiled-Roof Wing</figcaption>
               </button>
             </figure>
@@ -660,17 +667,25 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- Gallery Lightbox Modal -->
-  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-light-inverse-surface bg-opacity-95 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-label="Gallery preview">
-    <div class="max-w-4xl w-full bg-light-surface-container-lowest rounded-xl overflow-hidden border border-light-outline-variant">
-      <div class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline-variant">
-        <p id="lightbox-caption" class="font-body text-body-md text-light-on-surface"></p>
-        <button id="lightbox-close" type="button" aria-label="Close preview" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
-          <span class="material-symbols-outlined text-title-md">close</span>
-        </button>
-      </div>
-      <img id="lightbox-img" src alt class="w-full max-h-[768px] object-contain bg-light-surface-container-low" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+ 
+<div id="lightbox" class="hidden fixed inset-0 z-50 bg-light-inverse-surface bg-opacity-95 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Gallery preview">
+  <div class="w-full max-w-3xl max-h-[vh] bg-light-surface-container-lowest rounded-xl overflow-hidden border border-light-outline-variant flex flex-col">
+
+    <div class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline-variant shrink-0">
+      <p id="lightbox-caption" class="font-body text-body-md text-light-on-surface"></p>
+
+      <button id="lightbox-close" type="button" aria-label="Close preview" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low shrink-0">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
     </div>
+
+    <div class="flex items-center justify-center p-2 min-h-0">
+      <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[65vh] w-auto h-auto object-contain bg-light-surface-container-low rounded-lg">
+    </div>
+
   </div>
+</div>
+
 
   <script>
     (function () {
